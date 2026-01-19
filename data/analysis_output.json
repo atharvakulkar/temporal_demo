@@ -1,0 +1,11 @@
+{
+  "referral_id": "REF-sample",
+  "patient_name": "John Doe",
+  "dob": "1945-09-12",
+  "diagnosis": "CHF, progressive dyspnea",
+  "insurance": "Medicare",
+  "physician": "Dr. Alice Smith",
+  "raw_text_length": 123,
+  "analyzed_at": "2026-01-01T00:00:01Z",
+  "confidence": 0.92
+}

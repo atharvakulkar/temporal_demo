@@ -1,0 +1,18 @@
+{
+  "referral_id": "REF-sample",
+  "fetched_at": "2026-01-01T00:00:00Z",
+  "patient": {
+    "first_name": "John",
+    "last_name": "Doe",
+    "dob": "1945-09-12",
+    "age": 80,
+    "gender": "M",
+    "patient_id": "PAT-0001"
+  },
+  "diagnosis": "End-stage congestive heart failure",
+  "referring_physician": {
+    "name": "Dr. Alice Smith",
+    "npi": "1234567890"
+  },
+  "notes": "Sample placeholder file"
+}

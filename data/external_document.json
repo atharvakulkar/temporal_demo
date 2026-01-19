@@ -1,0 +1,6 @@
+{
+  "referral_id": "REF-sample",
+  "received_at": "2026-01-01T00:00:00Z",
+  "format": "text",
+  "content": "Patient: John Doe\nDOB: 1945-09-12\nDiagnosis: CHF, progressive dyspnea\nInsurance: Medicare\nReferring MD: Dr. Alice Smith\nNotes: Demo text"
+}
